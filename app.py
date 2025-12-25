@@ -4,7 +4,7 @@ import os
 from PIL import Image
 import google.generativeai as genai
 
-genai.configure(api_key="AIzaSyAZkl5WmOOF0_u-NU76Z4DT5CfG8VeUM2Q")
+genai.configure(api_key="urkey")
 
 
 # Load environment variables
@@ -51,3 +51,4 @@ if st.button("Analyze Meal"):
             response = get_gemini_response(prompt, image)
         st.subheader("Nutritional Information")
         st.write(response)
+
